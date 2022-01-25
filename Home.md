@@ -1,0 +1,3 @@
+Welcome to the BobandBosip wiki!
+
+the wiki is just for the help in the Mods folder...
